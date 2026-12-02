@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# Compilados del proyecto
+[Bb]in/
+[Oo]bj/
+*.pdb
+
+# Paquetes NuGet (se restauran desde packages.config)
+packages/
+*.nupkg
+
+# Binarios desplegados en la raíz (se generan al compilar)
+/*.dll
+/*.xml
+/*.exe
+/*.exe.config
+/*.InstallLog
+/*.InstallState
+
+# Logs y comprimidos
+*.log
+*.7z
+*.rar
+*.zip
